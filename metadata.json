@@ -1,0 +1,6 @@
+{
+  "name": "My 2027",
+  "description": "A serene, offline-ready personal vision board, goals, daily habits, and journal sanctuary for 2027.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
